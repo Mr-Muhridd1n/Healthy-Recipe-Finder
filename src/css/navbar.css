@@ -1,0 +1,32 @@
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--color-neutral-300);
+  padding: 2rem 6rem;
+  align-items: center;
+}
+.navbar__list {
+  display: flex;
+  gap: 4rem;
+}
+.navbar__list-item {
+  font-size: var(--font-size-preset-7);
+  font-weight: 600;
+
+  & a {
+    border-bottom: 3px solid transparent;
+    color: var(--color-neutral-900);
+    border-radius: 4px;
+    &.active {
+      border-color: var(--color-orange-500);
+    }
+  }
+}
+.navbar__recipes {
+  display: flex;
+  padding: 1.2rem 1.6rem;
+  font-weight: 700;
+  line-height: var(--line-height-relaxed);
+  letter-spacing: var(--letter-spacing-normal);
+}
