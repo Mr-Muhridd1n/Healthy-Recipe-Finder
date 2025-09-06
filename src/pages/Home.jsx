@@ -1,7 +1,5 @@
-import React from "react";
 import { Searchbar } from "../components/Searchbar";
 import { SelectButton } from "../components/SelectButton";
-import { Navbar } from "../components/Navbar";
 
 export const Home = () => {
   return (

@@ -24,20 +24,24 @@
 }
 
 .select-button {
-  padding: 8px 18px;
-  border: 1.5px solid #d6e3db;
-  border-radius: 8px;
-  background: #f6f8f7;
+  font-family: var(--font-primary);
+  padding: 10px 16px;
+  border: 1px solid var(--color-neutral-300);
+  border-radius: 1rem;
+  background-color: var(--color-neutral-0);
   cursor: pointer;
   display: flex;
   align-items: center;
   gap: 8px;
-  min-width: 150px;
-  font-weight: 500;
-  font-size: 16px;
-  color: #23422b;
-  box-shadow: "0 2px 8px rgba(0,0,0,0.06)";
-  outline: "2px solid #B6E2C6";
+  font-weight: 600;
+  font-size: var(--font-size-preset-7);
+  color: var(--color-neutral-900);
+  box-shadow: 0px 0px 0px 4px var(--colorsneutral900);
+
+  box-shadow: 0px 0px 0px 2px var(--colorsneutral0);
+  &:focus {
+    outline: 2px solid var(--color-neutral-900);
+  }
 }
 
 .select-button__item-wrapper {
@@ -78,6 +82,11 @@
   font-size: var(--font-size-preset-7);
   font-weight: 600;
   font-family: var(--font-primary);
+
+  &:focus {
+    outline: 2px solid var(--color-neutral-900);
+    outline-offset: 2px;
+  }
 }
 
 .select-button__item > input {

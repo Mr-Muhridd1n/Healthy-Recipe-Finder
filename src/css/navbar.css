@@ -18,7 +18,8 @@
     border-bottom: 3px solid transparent;
     color: var(--color-neutral-900);
     border-radius: 4px;
-    &.active {
+    &.active,
+    &:hover {
       border-color: var(--color-orange-500);
     }
   }
